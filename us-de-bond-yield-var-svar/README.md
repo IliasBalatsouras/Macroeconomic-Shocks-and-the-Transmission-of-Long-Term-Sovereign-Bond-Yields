@@ -44,13 +44,13 @@ was built from, for direct comparability):
 
 | Block | Variable | FRED series | Role |
 |---|---|---|---|
-| US (ordered first) | `us_ip` | INDPRO | real activity |
+| US  | `us_ip` | INDPRO | real activity |
 | | `us_cpi` | CPIAUCSL | prices |
 | | `fed_funds` | FEDFUNDS | policy instrument |
 | | `fed_bs` | WALCL (log) | unconventional policy |
 | | `vix` | VIXCLS | global risk sentiment |
 | | `us_10y` | GS10 | **US 10Y Treasury yield** |
-| DE/ECB (ordered second) | `de_ip` | DEUPROINDMISMEI | real activity |
+| DE/ECB | `de_ip` | DEUPROINDMISMEI | real activity |
 | | `de_cpi` | CP0000DEM086NEST | prices (HICP) |
 | | `ecb_rate` | ECBDFR | policy instrument |
 | | `ecb_bs` | ECBASSETSW (log) | unconventional policy |
